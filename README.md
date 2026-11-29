@@ -1,11 +1,32 @@
+<div align="center">
+
 # Portfólio — Matheus Bezerra
 
-Site de portfólio de **Matheus Bezerra**, engenheiro de software com forte especialidade em front-end e experiência full stack. O objetivo é apresentar o que ele constrói, como trabalha e como começar uma conversa sobre um projeto, atendendo dois públicos na mesma página:
+**Engenheiro de software, forte em front-end e com experiência full stack.**<br />
+Um site de página única, animado com critério, para apresentar o que ele constrói e como começar uma conversa.
+
+<br />
+
+![Demonstração do portfólio](docs/media/demo.gif)
+
+<br />
+
+![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Motion](https://img.shields.io/badge/Motion-14-FF8A3D)
+
+</div>
+
+---
+
+## Sobre o projeto
+
+Site de portfólio de **Matheus Bezerra**. O objetivo é apresentar o que ele constrói, como trabalha e como começar uma conversa sobre um projeto, atendendo dois públicos na mesma página:
 
 - **Clientes** que precisam de sites, sistemas, aplicativos ou APIs (público principal);
 - **Recrutadores e lideranças técnicas**, que encontram a trajetória, a stack e os projetos em camadas mais técnicas.
-
-> Capturas de tela serão adicionadas em breve.
 
 ## O que o site tem
 
