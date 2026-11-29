@@ -2,11 +2,6 @@
 
 # Portfólio — Matheus Bezerra
 
-**Engenheiro de software, forte em front-end e com experiência full stack.**<br />
-Um site de página única, animado com critério, para apresentar o que ele constrói e como começar uma conversa.
-
-<br />
-
 ![Demonstração do portfólio](docs/media/demo.gif)
 
 <br />
@@ -23,7 +18,7 @@ Um site de página única, animado com critério, para apresentar o que ele cons
 
 ## Sobre o projeto
 
-Site de portfólio de **Matheus Bezerra**. O objetivo é apresentar o que ele constrói, como trabalha e como começar uma conversa sobre um projeto, atendendo dois públicos na mesma página:
+Site de portfólio de **Matheus Bezerra**. O objetivo é apresentar o que ele constrói, como trabalha e quais projetos entregou, atendendo dois públicos na mesma página:
 
 - **Clientes** que precisam de sites, sistemas, aplicativos ou APIs (público principal);
 - **Recrutadores e lideranças técnicas**, que encontram a trajetória, a stack e os projetos em camadas mais técnicas.
@@ -34,16 +29,13 @@ Uma página única, em português (pt-BR), com estas seções:
 
 | Seção | Conteúdo |
 |---|---|
-| **Abertura** | Posicionamento, proposta de valor, retrato e a chamada principal "Conversar sobre um projeto" |
+| **Abertura** | Posicionamento, proposta de valor e retrato |
 | **Sobre** | Apresentação, formação e acesso discreto ao currículo |
 | **Serviços** | Sites e landing pages, sistemas e plataformas, aplicativos, APIs e integrações |
 | **Como trabalho** | Entendimento, definição, construção e evolução |
 | **Experiência** | Trajetória profissional em linha do tempo |
 | **Tecnologias** | Stack agrupada por finalidade |
 | **Trabalhos** | Projetos selecionados, com Copa Manager em destaque, FiscalFlow, DashGo e Marketplace App |
-| **Contato** | Formulário e canais diretos (e-mail, WhatsApp, LinkedIn e GitHub) |
-
-O botão fixo de WhatsApp acompanha o visitante e some quando o contato já está na tela.
 
 ## Movimento e interação
 
@@ -61,7 +53,6 @@ O site é animado, mas com critério. Tudo respeita `prefers-reduced-motion` e n
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS 4](https://tailwindcss.com/)
 - [Motion](https://motion.dev/) para animações e [Lenis](https://lenis.darkroom.engineering/) para a rolagem suave
-- [Zod](https://zod.dev/) para validar o formulário de contato (carregado só quando o formulário se aproxima da tela)
 - Fontes **Sora** (títulos) e **Inter** (texto), hospedadas pelo `next/font`
 
 ## Qualidade
@@ -69,7 +60,7 @@ O site é animado, mas com critério. Tudo respeita `prefers-reduced-motion` e n
 - **Acessibilidade:** navegação por teclado, foco visível, link para pular ao conteúdo, nomes acessíveis, contraste conferido e alternativas para movimento reduzido;
 - **Responsivo:** conferido de 320 px a 1440 px, com layouts próprios para celular, tablet e desktop;
 - **SEO técnico:** metadados, Open Graph, dados estruturados (JSON-LD), `sitemap.xml`, `robots.txt` e manifesto;
-- **Desempenho:** página totalmente estática, imagens otimizadas pelo Next, validação do formulário carregada sob demanda e apenas os subconjuntos de fonte necessários.
+- **Desempenho:** página totalmente estática, imagens otimizadas pelo Next e apenas os subconjuntos de fonte necessários.
 
 ## Como rodar
 
@@ -103,9 +94,9 @@ Copie `.env.example` para `.env.local` e ajuste:
 
 ```
 app/            Páginas, metadados, sitemap, robots, manifesto e imagem de compartilhamento
-components/     layout, seções, palcos de rolagem, movimento, abertura, formulário e UI
+components/     layout, seções, palcos de rolagem, movimento, abertura e UI
 content/        Textos e dados do site, em arquivos TypeScript (um por seção)
-lib/            Tokens de movimento, utilitários, validação e envio do formulário
+lib/            Tokens de movimento, utilitários
 types/          Tipos do conteúdo
 public/assets/  Logo, retrato, currículo e capas dos projetos
 docs/           Estratégia de conteúdo, identidade visual e handoff de design
@@ -121,12 +112,6 @@ Os textos ficam em `content/`, separados dos componentes. Para mudar uma frase o
 - [`PRODUCT.md`](PRODUCT.md) e [`DESIGN.md`](DESIGN.md): contexto do produto e sistema de design extraído do código.
 
 Esses documentos são a fonte de verdade da versão 1. Textos aprovados não são alterados sem autorização, e o site não inventa métricas, clientes nem depoimentos.
-
-## Estado atual e próximos passos
-
-- O **envio do formulário de contato ainda não está configurado**: a interface avisa isso com honestidade e orienta o uso dos canais diretos (e-mail e WhatsApp).
-- Não há painel administrativo na versão 1, por decisão do projeto.
-- A seção de Trabalhos foi pensada para crescer: novos projetos entram como novos cards, sem refazer a página.
 
 ## Créditos
 
